@@ -1,0 +1,56 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="pb-circle">
+      <circle cx="50" cy="50" r="44"/>
+    </clipPath>
+    <clipPath id="pb-top">
+      <rect x="0" y="0" width="100" height="50"/>
+    </clipPath>
+    <clipPath id="pb-bot">
+      <rect x="0" y="50" width="100" height="50"/>
+    </clipPath>
+  </defs>
+
+  <!-- Aro externo -->
+  <circle cx="50" cy="50" r="48" fill="#3a3a3a"/>
+  <!-- Aro cinza -->
+  <circle cx="50" cy="50" r="46" fill="#b0b0b0"/>
+
+  <!-- Metade superior: azul -->
+  <rect x="0" y="0" width="100" height="50" fill="#002776" clip-path="url(#pb-circle)"/>
+  <!-- Metade inferior: verde -->
+  <rect x="0" y="50" width="100" height="50" fill="#009b3a" clip-path="url(#pb-circle)"/>
+  <!-- Faixa amarela embaixo -->
+  <rect x="0" y="68" width="100" height="26" fill="#fedf00" clip-path="url(#pb-circle)"/>
+
+  <!-- Estrelas — Cruzeiro do Sul (aproximação) -->
+  <!-- Estrela grande (Gacrux) -->
+  <polygon points="50,14.5 51.6,19.5 56.8,19.5 52.6,22.5 54.2,27.5 50,24.5 45.8,27.5 47.4,22.5 43.2,19.5 48.4,19.5"
+           fill="white"/>
+  <!-- Estrela média-grande (Acrux) -->
+  <polygon points="30,22 31.2,25.6 34.8,25.6 32,27.8 33.2,31.4 30,29.2 26.8,31.4 28,27.8 25.2,25.6 28.8,25.6"
+           fill="white"/>
+  <!-- Estrela média (Beta Crucis) -->
+  <polygon points="68,19 68.9,21.8 71.8,21.8 69.5,23.5 70.4,26.3 68,24.6 65.6,26.3 66.5,23.5 64.2,21.8 67.1,21.8"
+           fill="white"/>
+  <!-- Estrela pequena (Delta Crucis) -->
+  <polygon points="60,31 60.7,33.2 63.1,33.2 61.2,34.6 61.9,36.8 60,35.4 58.1,36.8 58.8,34.6 56.9,33.2 59.3,33.2"
+           fill="white"/>
+  <!-- Estrela minúscula (Epsilon Crucis) -->
+  <polygon points="38,36 38.5,37.6 40.2,37.6 38.9,38.6 39.4,40.2 38,39.2 36.6,40.2 37.1,38.6 35.8,37.6 37.5,37.6"
+           fill="white"/>
+
+  <!-- Faixa central preta -->
+  <rect x="2" y="44" width="96" height="12" fill="#1a1a1a"/>
+
+  <!-- Botão central -->
+  <circle cx="50" cy="50" r="10" fill="white"/>
+  <circle cx="50" cy="50" r="6.5" fill="#b0b0b0"/>
+  <circle cx="50" cy="50" r="6.5" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+
+  <!-- Brilho no botão -->
+  <circle cx="47.5" cy="47.5" r="2" fill="rgba(255,255,255,0.6)"/>
+
+  <!-- Aro externo (borda) -->
+  <circle cx="50" cy="50" r="46" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+</svg>
